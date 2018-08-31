@@ -1,5 +1,5 @@
-[[Link Navigation|WikiLink]]
-** Mainpage|Mainpage
+[[Navigation|WikiLink]]
+[[Mainpage|WikiLink]]
 ** Installation|Installation
 ** Customization|Customization
 ** Reporting Bugs|Reporting Bugs
