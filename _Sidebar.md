@@ -1,4 +1,6 @@
-[Home] (https://www.google.com)
+{% include mathjax_support %}
+
+*[Home]
 [Installation]
 [Customization]
 [Reporting Bugs]
