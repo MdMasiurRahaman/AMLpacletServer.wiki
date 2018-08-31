@@ -1,4 +1,4 @@
-* Navigation
+[[Link Navigation|WikiLink]]
 ** Mainpage|Mainpage
 ** Installation|Installation
 ** Customization|Customization
