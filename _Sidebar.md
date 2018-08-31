@@ -1,9 +1,9 @@
 # Navigation
 
-## [[Mainpage|WikiLink]]
+### [[Mainpage|WikiLink]]
 
-## [[Installation|WikiLink]]
+### [[Installation|WikiLink]]
 
-## [[Customization|WikiLink]]
+### [[Customization|WikiLink]]
 
-## [[Contributing|WikiLink]]
+###  [[Contributing|WikiLink]]
