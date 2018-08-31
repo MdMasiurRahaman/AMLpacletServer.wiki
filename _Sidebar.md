@@ -1,6 +1,6 @@
 * Navigation
 ** Home
-** Installation
-*** Customization
-*** Reporting Bugs
-**** Contributing
+*** Installation
+**** Customization
+***** Reporting Bugs
+****** Contributing
