@@ -1,6 +1,6 @@
 # Navigation
 
-### [[Mainpage|WikiLink]]
+### [[Home|WikiLink]]
 ### [[Installation|WikiLink]]
 ### [[Customization|WikiLink]]
 ### [[Report Bugs|WikiLink]]
