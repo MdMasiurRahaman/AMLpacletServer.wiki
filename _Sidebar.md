@@ -6,6 +6,4 @@
 
 [[Customization|WikiLink]]
 
-[ReportingBugs|WikiLink]]
-
 [[Contributing|WikiLink]]
