@@ -1,5 +1,5 @@
-Home
-Installation
-Customization
-Reporting Bugs
-Contributing
+[Home]
+[Installation]
+[Customization]
+[Reporting Bugs]
+[Contributing]
