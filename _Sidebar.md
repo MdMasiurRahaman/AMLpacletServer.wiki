@@ -1,4 +1,4 @@
-[[Navigation|WikiLink]]
+Navigation
 
 [[Mainpage|WikiLink]]
 
