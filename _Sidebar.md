@@ -1,7 +1,11 @@
 [[Navigation|WikiLink]]
 
 [[Mainpage|WikiLink]]
-** Installation|Installation
-** Customization|Customization
-** Reporting Bugs|Reporting Bugs
-** Contributing|Contributing
+
+[[Installation|WikiLink]]
+
+[[Customization|WikiLink]]
+
+[Reporting Bugs|WikiLink]]
+
+[[Contributing|WikiLink]]
