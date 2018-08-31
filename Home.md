@@ -4,7 +4,7 @@ This server is maintained by the members of the AML with the purpose of having a
 
 For more information see the following pages in the Wiki:
 
-### [[Installation|WikiLink]]
-### [[Customization|WikiLink]]
-### [[Report Bugs|WikiLink]]
-###  [[Contributing|WikiLink]]
+### [[Installation|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Installation]]
+### [[Customization|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Customization]]
+### [[Report Bugs|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Report Bugs]]
+###  [[Contributing|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Contributing]]
