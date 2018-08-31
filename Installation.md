@@ -1,7 +1,5 @@
-Installing things from the server is a simple process. It's three steps:
 
-Head over to the main package index
+For example to install the "HaneeshPackages" use the following command in Mathematica
 
-Find your package 
-
-Follow the installation instructions on the page:
+PacletInstall["HaneeshPackages", 
+ "Site" -> "http://github.com/MdMasiurRahaman/AML_PacletServer"]
