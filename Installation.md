@@ -7,7 +7,7 @@ For example to install the "HaneeshPackages" use the following command in Mathem
 PacletInstall["HaneeshPackages", 
  "Site" -> "http://github.com/MdMasiurRahaman/AML_PacletServer"]
 
-2) Download from the GitHub repository ( http://github.com/MdMasiurRahaman/AML_PacletServer ) and install it using the full path to the downloaded .paclet file.
+2) Download the desired package from the GitHub repository (http://github.com/MdMasiurRahaman/AML_PacletServer ) and install that using the full path to the downloaded .paclet file.
 
 For example, if HaneeshPackages-1.0.0.paclet was downloaded into the ~/Downloads directory, then evaluate
 
