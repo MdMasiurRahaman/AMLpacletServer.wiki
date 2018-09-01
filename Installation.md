@@ -1,4 +1,4 @@
-Using **PacletInstall** there are different ways of installing the packages:
+A package can be installed using the command **PacletInstall** in Mathematica, in the following ways:
 
 1) Use the URL address and install it.
 
