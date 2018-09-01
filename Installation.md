@@ -2,12 +2,12 @@ Using **PacletInstall** there are different ways of installing the packages:
 
 1) Use the URL address and install it.
 
-For example to install the "HaneeshPackages" use the following command in Mathematica
+For example to install the **"HaneeshPackages"** use the following command in Mathematica
 ```diff
 PacletInstall["HaneeshPackages", 
  "Site" -> "http://github.com/MdMasiurRahaman/AML_PacletServer"]
 ```
-2) Download the desired package from the GitHub repository (http://github.com/MdMasiurRahaman/AML_PacletServer ) and install that using the full path to the downloaded .paclet file.
+2) Download the desired package from the GitHub repository (https://github.com/MdMasiurRahaman/AML_PacletServer/tree/master/AML_paclets) and install that using the full path to the downloaded **.paclet** file.
 
 For example, if HaneeshPackages-1.0.0.paclet was downloaded into the ~/Downloads directory, then evaluate
 
