@@ -9,7 +9,7 @@ PacletInstall["HaneeshPackages",
 ```
 2) Download the desired package from the GitHub repository (https://github.com/MdMasiurRahaman/AML_PacletServer/tree/master/AML_paclets) and install that using the full path to the downloaded **.paclet** file.
 
-For example, if _HaneeshPackages-1.0.0.paclet_ was downloaded into the ~/Downloads directory, then evaluate
+For example, if **_HaneeshPackages-1.0.0.paclet_** was downloaded into the ~/Downloads directory, then evaluate
 
 ```diff
 PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"]
