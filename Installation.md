@@ -4,8 +4,8 @@ A package can be installed using the command **PacletInstall** in Mathematica in
 
 For example to install the **"HaneeshPackages"** use the following command in Mathematica
 ````````````````````diff
-**PacletInstall["HaneeshPackages", **
- **"Site" -> "http://github.com/MdMasiurRahaman/AML_PacletServer"]**
+PacletInstall["HaneeshPackages", 
+ "Site" -> "http://github.com/MdMasiurRahaman/AML_PacletServer"]
 ````````````````````
 2) Download the desired package from the GitHub repository (https://github.com/MdMasiurRahaman/AML_PacletServer/tree/master/AML_paclets) and install that using the full path to the downloaded **.paclet** file.
 
