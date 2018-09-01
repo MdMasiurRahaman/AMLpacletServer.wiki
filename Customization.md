@@ -12,4 +12,4 @@ More information can be added via the custom **"PacletServer"** extension. Here'
     "License" -> "YourLicense"
   }
 ````````````````
-The **"Tags"** and **"Categories"** will go into the search functionality and the **"License"** will display on the page. **"Description"** of the package is encouraged instead of the default when building the page.
+The **"Tags"** and **"Categories"** will go into the search functionality and the **"License"** will display on the page. Providing **"Description"** of the package is encouraged instead of the default when building the page.
