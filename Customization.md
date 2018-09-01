@@ -1,8 +1,8 @@
 ## Via PacletInfo.m
 
-Customization is recommended through modification of "PacletInfo.m" file of the package. A good example of a customized file can be considered [this](https://github.com/b3m2a1/mathematica-BTools/blob/master/PacletInfo.m).
+Customization is recommended through modification of **"PacletInfo.m"** file of the package. A good example of a customized file can be considered [this](https://github.com/b3m2a1/mathematica-BTools/blob/master/PacletInfo.m).
 
-More information can be added via the custom "PacletServer" extension. Here's an example of the things that can be added to this extension:
+More information can be added via the custom **"PacletServer"** extension. Here's an example of the things that can be added to this extension:
 ````````````````diff
 {
     "PacletServer",
@@ -12,4 +12,4 @@ More information can be added via the custom "PacletServer" extension. Here's an
     "License" -> "YourLicense"
   }
 ````````````````
-The "Tags" and "Categories" will go into the search functionality and the "License" will display on the page. 
+The **"Tags"** and **"Categories"** will go into the search functionality and the **"License"** will display on the page. **"Description"** of the package is encouraged instead of the default when building the page.
