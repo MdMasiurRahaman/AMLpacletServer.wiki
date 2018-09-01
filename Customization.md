@@ -1,4 +1,4 @@
-# Via PacletInfo.m
+## Via PacletInfo.m
 
 Customization is recommended through modification of "PacletInfo.m" file of the package. A good example of a customized file can be considered this. 
 
