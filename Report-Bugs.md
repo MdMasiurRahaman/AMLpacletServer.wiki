@@ -1,1 +1,1 @@
-Please report the Bugs on the issues page of the server.
+Please report the Bugs on the [issues page](https://github.com/MdMasiurRahaman/AML_PacletServer/issues) of the server.
