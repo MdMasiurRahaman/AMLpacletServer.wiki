@@ -1,4 +1,4 @@
-Using *PacletInstall* there are different ways of installing the packages:
+Using **PacletInstall** there are different ways of installing the packages:
 
 1) Use the URL address and install it.
 
