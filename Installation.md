@@ -11,4 +11,6 @@ PacletInstall["HaneeshPackages",
 
 For example, if HaneeshPackages-1.0.0.paclet was downloaded into the ~/Downloads directory, then evaluate
 
+```diff
 PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"]
+```
