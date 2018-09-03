@@ -22,4 +22,4 @@ PacletSiteUpdate::err: An error occurred attempting to update paclet information
 
 PacletInstall::notavail: No paclet named HaneeshPackages is available for download from any currently enabled paclet sites.
 ````````````````````
-It might be due to not having accessibility to the private GitHub repository. In those cases downloading the .paclet file is recommended.
+It might be due to not having accessibility to the private GitHub repository. In those cases downloading the **.paclet** file is recommended.
