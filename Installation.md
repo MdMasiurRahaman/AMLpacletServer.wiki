@@ -18,8 +18,8 @@ PacletInstall["HaneeshPackages",
 
 However, if it shows error as 
 ````````````````````diff
-**PacletSiteUpdate**::err: An error occurred attempting to update paclet information from site http://github.com/MdMasiurRahaman/AML_PacletServer. Does not appear to be a valid paclet site
+PacletSiteUpdate::err: An error occurred attempting to update paclet information from site http://github.com/MdMasiurRahaman/AML_PacletServer. Does not appear to be a valid paclet site
 
-**PacletInstall**::notavail: No paclet named HaneeshPackages is available for download from any currently enabled paclet sites.
+PacletInstall::notavail: No paclet named HaneeshPackages is available for download from any currently enabled paclet sites.
 ````````````````````
 It might be due to not having accessibility to the private GitHub repository. In those cases downloading the .paclet file is recommended.
