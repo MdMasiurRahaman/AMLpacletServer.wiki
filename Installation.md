@@ -1,7 +1,7 @@
 A package can be installed using the command **PacletInstall** in Mathematica in the following ways:
 
 
-1) Use the raw URL address and install it.
+1) Use the **raw URL address** and install it.
 
 For example to install the **"HaneeshPackages"** use the following command in Mathematica
 ````````````````````diff
