@@ -1,7 +1,7 @@
 A package can be installed using the command **PacletInstall** in Mathematica in the following ways:
 
 
-1) Use the **raw URL address** and install it.
+1) Use the **URL address** and install it. On GitHub, the shareable download link, or raw file download URL is in the format:
 
 ````````````````````diff
 http://raw.githubusercontent.com/user/repository/branch/filename
