@@ -3,6 +3,9 @@ A package can be installed using the command **PacletInstall** in Mathematica in
 
 1) Use the **raw URL address** and install it.
 
+````````````````````diff
+http://raw.githubusercontent.com/user/repository/branch/filename
+````````````````````
 For example to install the **"HaneeshPackages"** use the following command in Mathematica
 ````````````````````diff
 PacletInstall["HaneeshPackages", 
