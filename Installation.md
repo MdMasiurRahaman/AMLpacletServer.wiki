@@ -4,13 +4,13 @@ A package can be installed using the command **PacletInstall** in Mathematica in
 1) Use the **URL address** and install it. On GitHub, the shareable download link, or raw file download URL is in the format:
 
 ````````````````````diff
-http://raw.githubusercontent.com/user/repository/branch/filename
+http://raw.githubusercontent.com/user/repository/branch
 ````````````````````
 For example to install the **"HaneeshPackages"** use the following command in Mathematica
 ````````````````````diff
 PacletInstall["HaneeshPackages", 
  "Site" -> 
-  "http://raw.githubusercontent.com/MdMasiurRahaman/AMLpacletServer/master/AMLpaclets"]
+  "http://raw.githubusercontent.com/MdMasiurRahaman/AMLpacletServer/master"]
 ````````````````````
 
 2) Download the desired package from the GitHub repository https://github.com/MdMasiurRahaman/AMLpacletServer/tree/master/AMLpaclets and install that using the full path to the downloaded **.paclet** file.
