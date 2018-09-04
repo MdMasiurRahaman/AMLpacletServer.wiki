@@ -10,10 +10,10 @@ For example to install the **"HaneeshPackages"** use the following command in Ma
 ````````````````````diff
 PacletInstall["HaneeshPackages", 
  "Site" -> 
-  "http://raw.githubusercontent.com/MdMasiurRahaman/AML_PacletServer/master/AML_paclets"]
+  "http://raw.githubusercontent.com/MdMasiurRahaman/AMLpacletServer/master/AMLpaclets"]
 ````````````````````
 
-2) Download the desired package from the GitHub repository https://github.com/MdMasiurRahaman/AML_PacletServer/tree/master/AML_paclets and install that using the full path to the downloaded **.paclet** file.
+2) Download the desired package from the GitHub repository https://github.com/MdMasiurRahaman/AMLpacletServer/tree/master/AMLpaclets and install that using the full path to the downloaded **.paclet** file.
 
 For example, if **_HaneeshPackages-1.0.0.paclet_** was downloaded into the ~/Downloads directory, then evaluate
 
