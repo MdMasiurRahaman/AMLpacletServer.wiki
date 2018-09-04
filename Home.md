@@ -1,5 +1,5 @@
 
-## Welcome to the AML_PacletServer wiki!
+## Welcome to the AMLpacletServer wiki!
 
 
 This server is maintained by the members of the AML with the purpose of having an asset of Mathematica packages developed in the AML.
