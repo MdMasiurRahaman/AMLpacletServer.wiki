@@ -10,7 +10,7 @@ Pacletinfo = Paclet[Name -> "HaneeshPackages",
     Description -> "Create partial differential operator symbols.",
     Creator -> "Haneesh Kesari"];
 
-Export["PacletInfo.m", Pacletinfo];.
+Export["PacletInfo.m", Pacletinfo].
 ````````````````````
 The above code is although sufficient to make it possible to pack and install a paclet, but not for making it loadable with Needs. To load the package with Needs command in mathematica, we need to add the "Kernel" extension:
 
@@ -26,6 +26,6 @@ Pacletinfo = Paclet[Name -> "HaneeshPackages",
      }
    ];
 
-Export["PacletInfo.m", Pacletinfo];.
+Export["PacletInfo.m", Pacletinfo].
 ````````````````````
 
