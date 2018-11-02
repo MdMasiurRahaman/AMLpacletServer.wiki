@@ -28,4 +28,8 @@ Pacletinfo = Paclet[Name -> "HaneeshPackages",
 
 Export["PacletInfo.m", Pacletinfo].
 ````````````````````
+The two critical arguments to the `"Kernel"`` extension are:
 
+Context sets the context of the package. Whatever you put here will be recognized by Needs and FindFile, but ideally it should also be compatible with the package name and the standard file name resolution.
+
+Root sets the application root. FindFile seems to resolve the context to a path through this, but also following the standard rules.
