@@ -6,7 +6,7 @@ For example, if **_HaneeshPackages-1.0.0.paclet_** was downloaded into the ~/Dow
 
 ````````````````````diff
 PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"]
-
+````````````````````
 
 2) Use the **URL address** and install it. On GitHub, the shareable download link, or raw file download URL is in the format:
 
@@ -20,5 +20,3 @@ PacletInstall["HaneeshPackages",
   "http://raw.githubusercontent.com/MdMasiurRahaman/AMLpacletServer/master"]
 ````````````````````
 
-
-````````````````````
