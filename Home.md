@@ -8,7 +8,6 @@ For more information see the following pages in the Wiki:
 
 ##### [[Creating Paclet|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Creating Paclet]]
 ##### [[Installation|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Installation]]
-##### [[Using package|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Using package]]
 ##### [[Customization|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Customization]]
 ##### [[Report Bugs|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Report Bugs]]
 ##### [[Contributing|https://github.com/MdMasiurRahaman/AML_PacletServer/wiki/Contributing]]
