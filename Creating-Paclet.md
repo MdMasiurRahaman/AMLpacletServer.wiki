@@ -34,7 +34,7 @@ Context sets the context of the package. Whatever you put here will be recognize
 
 Root sets the application root. FindFile seems to resolve the context to a path through this, but also following the standard rules.
 
-Make a folder name " HaneeshPackages" within which keep the files "PacletInfo.m", kernel folder with "init.m" and "HaneeshPackages.m". Then bundle the package into a .paclet file using the following command in mathematica:
+Make a folder name "HaneeshPackages" within which keep the files "PacletInfo.m", kernel folder with "init.m" and "HaneeshPackages.m". Then bundle the package into a ".paclet" file using the following command in mathematica:
 
 ````````````````````diff
 Needs["PacletManager`"]
