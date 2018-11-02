@@ -41,3 +41,4 @@ Needs["PacletManager`"]
 PackPaclet["HaneeshPackages"]
 
 ````````````````````
+See [this blog](http://community.wolfram.com/groups/-/m/t/961186) as a reference.
