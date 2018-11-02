@@ -16,4 +16,4 @@ To check whether the package is working properly use the following command
 ````````````````````diff
 pdConv[f].
 ````````````````````
-The output should be change of style of the "f" from text to mathematical expression.
+The output should be mathematical version of "f" instead of text one.
