@@ -8,7 +8,8 @@ Pacletinfo = Paclet[Name -> "HaneeshPackages",
     Version -> "1.0.0",
     MathematicaVersion -> "10.0+",
     Description -> "Create partial differential operator symbols.",
-    Creator -> "Haneesh Kesari"
+    Creator -> "Haneesh Kesari"]
+
 Export["PacletInfo.m", Pacletinfo]
 ````````````````````
 
