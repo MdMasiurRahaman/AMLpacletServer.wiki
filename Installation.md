@@ -12,7 +12,7 @@ After installing the paclet use the following command to load the package in Mat
 ````````````````````diff
 Needs["HaneeshPackages`"].
 ````````````````````
-To check whether the package is working correcting use the following command
+To check whether the package is working properly use the following command
 ````````````````````diff
 pdConv[f].
 ````````````````````
