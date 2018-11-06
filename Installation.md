@@ -7,6 +7,11 @@ For example, if **_HaneeshPackages-1.0.0.paclet_** was downloaded into the ~/Dow
 ````````````````````diff
 PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"].
 ````````````````````
+The output should be shown as 
+````````````````````diff
+Paclet["HaneeshPackages","1.0.0",<>].
+````````````````````
+
 After installing the paclet use the following command to load the package in Mathematica
 
 ````````````````````diff
