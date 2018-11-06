@@ -42,4 +42,4 @@ and the output should be shown as
  HaneeshPackages`
 HKmail	MonthCalendar	pdConv	WMeaning	WSyn
 ````````````````````
-Then by clicking on the functions, we know how the functions works.
+Then by clicking on the functions, we know how the functions works and start using them.
