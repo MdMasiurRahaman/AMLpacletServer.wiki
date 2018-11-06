@@ -23,7 +23,8 @@ and the output should be
 {Name->HaneeshPackages,Version->1.0.0,BuildNumber->,Qualifier->,WolframVersion->10.0+,
 SystemID->All,Description->Create partial differential operator symbols.,Category->,
 Creator->Haneesh Kesari,Publisher->,Support->,Internal->False,Location->
-C:\Users\masiu\AppData\Roaming\Mathematica\Paclets\Repository\HaneeshPackages-1.0.0,Context->{HaneeshPackages`},Enabled->True,Loading->Manual}
+C:\Users\masiu\AppData\Roaming\Mathematica\Paclets\Repository\HaneeshPackages-1.0.0,
+Context->{HaneeshPackages`},Enabled->True,Loading->Manual}
 ````````````````````
 After installing the paclet use the following command to load the package in Mathematica
 
