@@ -5,19 +5,19 @@ Download the desired package from the GitHub repository https://github.com/MdMas
 For example, if **_HaneeshPackages-1.0.0.paclet_** was downloaded into the ~/Downloads directory, then evaluate
 
 ````````````````````diff
-PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"].
+PacletInstall["~/Downloads/HaneeshPackages-1.0.0.paclet"]
 ````````````````````
-The output should be shown as 
+and the output should be shown as 
 
 ````````````````````diff
-Paclet["HaneeshPackages","1.0.0",<>].
+Paclet["HaneeshPackages","1.0.0",<>]
 ````````````````````
 In order to verify the installation is done with correct "Context", check the paclet information using the command "PacletInformation". For example, to check the installation of "HaneeshPackages" use
  
 ````````````````````diff
-PacletInformation["HaneeshPackages"],
+PacletInformation["HaneeshPackages"]
 ````````````````````
-and the output should be
+and the output should be shown as 
 
 ````````````````````diff
 {Name->HaneeshPackages,Version->1.0.0,BuildNumber->,Qualifier->,WolframVersion->10.0+,
@@ -31,8 +31,15 @@ After installing the paclet use the following command to load the package in Mat
 ````````````````````diff
 Needs["HaneeshPackages`"].
 ````````````````````
-To check whether the package is working properly use the following command
+In order to know the functions defined in the package use 
+
 ````````````````````diff
-pdConv[f].
+?HaneeshPackages`*
 ````````````````````
-The output should be mathematical version of "f" instead of text one.
+and the output should be shown as 
+
+````````````````````diff
+ HaneeshPackages`
+HKmail	MonthCalendar	pdConv	WMeaning	WSyn
+````````````````````
+Then by clicking on the functions, we know how the functions works.
